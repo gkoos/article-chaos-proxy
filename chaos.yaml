@@ -1,0 +1,8 @@
+port: 8080
+target: http://localhost:3000
+
+routes:
+  /api:
+    - latency:
+        ms: 2000
+    - cors: {}
